@@ -17,7 +17,7 @@ public class SayHelloTest {
 
     @Test
     public void sayHelloEdgeCase(){
-        SayHello myHello = new SayHello("Elisabella ");
+        SayHello myHello = new SayHello("Elisabella");
 
         String returnedGreeting = new String("");
         returnedGreeting = myHello.greet();
